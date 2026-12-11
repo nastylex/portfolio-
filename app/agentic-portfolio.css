@@ -38,4 +38,12 @@
 @media (max-width: 800px) { .portfolio-title { font-size: 24vw; } }
 .selection-two { display: none; }
 @media (max-width: 600px) { .portfolio-title { font-size: 24vw; } .agent-selection, .cursor-two, .cross-two, .ibeam-one { display: none; } .cursor-one { top: 10%; } }
-@media (prefers-reduced-motion: reduce) { .agentic-portfolio *, .agentic-portfolio *::before, .agentic-portfolio *::after { animation: none !important; scroll-behavior: auto !important; transition: none !important; } }
+.build-stage { position: fixed; inset: 0; z-index: 20; overflow: hidden; pointer-events: none; }
+.build-cursor { position: absolute; top: 0; left: 0; display: flex; align-items: flex-start; color: var(--cursor); opacity: 0; filter: drop-shadow(0 2px 2px #000); transition: opacity .2s ease; will-change: transform; }
+.build-cursor svg { width: 20px; height: 20px; }
+.build-cursor span { margin-top: 16px; padding: 3px 6px; background: var(--cursor); color: var(--ink); font-size: 9px; font-weight: 700; }
+.build-cursor-create { color: var(--red); }
+.build-cursor-create span { background: var(--red); }
+.build-active [data-build] { clip-path: inset(0 calc((1 - var(--build-progress, 1)) * 100%) 0 0); }
+.build-active [data-build]:focus-within { clip-path: none; }
+@media (prefers-reduced-motion: reduce) { .agentic-portfolio *, .agentic-portfolio *::before, .agentic-portfolio *::after { animation: none !important; scroll-behavior: auto !important; transition: none !important; } .build-active [data-build] { clip-path: none; } }
