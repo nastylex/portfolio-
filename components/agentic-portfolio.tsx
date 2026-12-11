@@ -18,7 +18,6 @@ export function AgenticPortfolio({ profile, interests }: { profile: Profile; int
       <AgentCursors />
       <div className="hero-content">
         <div className="identity-block"><p className="hello-script">Hello, I&apos;m</p><h1 id="hero-title">{profile.alias.toUpperCase()}<span>.</span></h1><p className="real-name">{profile.name.toUpperCase()} <span>↗</span></p><div className="role-line"><span className="live-dot" /><span>{profile.role.toUpperCase()}</span><span className="typing-caret" /></div><p className="agent-intro">{profile.introduction}</p><div className="agent-actions"><a className="agent-button" href="#contact">LET&apos;S CONNECT <ArrowUpRight size={17} /></a><a className="agent-text-link" href="#interests">EXPLORE MY WORLD <ArrowDownRight size={17} /></a></div></div>
-        <div className="hero-note"><div className="note-top"><span>FIELD NOTES / 001</span><Asterisk size={19} /></div><p>Curiosity is the<br /><strong>starting point.</strong></p><div className="note-bottom"><span>LEARN. BUILD. REPEAT.</span><span>✳</span></div></div>
       </div>
       <div className="hero-bottom"><span><ArrowDown size={16} /> SCROLL TO EXPLORE</span><span>DESIGNED TO KEEP MOVING <span className="accent-text">✳</span></span></div>
     </section>
